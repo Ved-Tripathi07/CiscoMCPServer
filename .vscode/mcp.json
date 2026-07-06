@@ -1,0 +1,29 @@
+{
+	"servers": {
+		"cisco-mcp-server": {
+			"command": "python",
+			"args": [
+				"-m",
+				"mcp_server.server"
+			],
+			"cwd": "C:\\Users\\vedprakash.tiwari\\Downloads\\Netbot\\Cicsco_MCP_New",
+			"env": {
+				"CISCO_USERNAME": "admin",
+				"CISCO_PASSWORD": "bgp007",
+				"CISCO_ENABLE_PASSWORD": "bgp007"
+			},
+			"type": "stdio"
+		},
+		"cisco-cli-mcp": {
+			"type": "stdio",
+			"command": "python",
+			"args": [
+				"-m",
+				"mcp_server.server",
+				"--cwd",
+				"C:\\Users\\vedprakash.tiwari\\Downloads\\Netbot\\Cicsco_MCP_New"
+			]
+		}
+	},
+	"inputs": []
+}

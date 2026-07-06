@@ -1,0 +1,142 @@
+{"timestamp": "2026-06-29T14:05:56.587822+00:00", "device": "", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ndevice\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short"}
+[AUDIT] FAILED | device= | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.599549+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:05:56.608952+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:05:56.620515+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["reload"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.914471+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version", "interface Loopback0"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=2
+{"timestamp": "2026-06-29T14:05:56.930400+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.947474+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["hostname R1"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.961238+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.975452+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:05:56.992254+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Device '10.0.0.1' not found in inventory."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:06:35.453107+00:00", "device": "", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ndevice\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short"}
+[AUDIT] FAILED | device= | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:06:35.461631+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:06:35.467538+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:06:35.473538+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["reload"], "success": false, "error": "VALIDATION: Blocked dangerous command: 'reload'"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:06:35.481416+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version", "interface Loopback0"], "success": false, "error": "VALIDATION: Mixed operational and configuration commands are not allowed."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=2
+{"timestamp": "2026-06-29T14:06:35.487983+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:06:35.496675+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["hostname R1"], "mode": "config", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=config | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:06:35.502782+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Authentication failed"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:06:35.510279+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Failed to connect to 10.0.0.1"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:06:35.516770+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Connection timed out"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:11:19.771832+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version", "show ip route"], "mode": "show", "success": false, "execution_time_seconds": 1.04, "error": "An unexpected error occurred during execution."}
+[AUDIT] FAILED | device=10.1.15.113 | mode=show | commands=2 | time=1.040s
+{"timestamp": "2026-06-29T14:15:56.821580+00:00", "device": "", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ndevice\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short"}
+[AUDIT] FAILED | device= | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:15:56.831422+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:15:56.839920+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-29T14:15:56.851451+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["reload"], "success": false, "error": "VALIDATION: Blocked dangerous command: 'reload'"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-29T14:15:56.861208+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version", "interface Loopback0"], "success": false, "error": "VALIDATION: Mixed operational and configuration commands are not allowed."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=2
+{"timestamp": "2026-06-29T14:15:56.906455+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:15:56.926159+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["hostname R1"], "mode": "config", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=config | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:15:56.943008+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Authentication failed"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:15:56.953811+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Failed to connect to 10.0.0.1"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:15:56.964555+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 0.0, "error": "Connection timed out"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=show | commands=1 | time=0.000s
+{"timestamp": "2026-06-29T14:18:35.340772+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 3.302, "error": "Authentication failed for device 10.1.15.113."}
+[AUDIT] FAILED | device=10.1.15.113 | mode=show | commands=1 | time=3.302s
+{"timestamp": "2026-06-29T14:19:14.455740+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": false, "execution_time_seconds": 2.71, "error": "Authentication failed for device 10.1.15.113."}
+[AUDIT] FAILED | device=10.1.15.113 | mode=show | commands=1 | time=2.710s
+{"timestamp": "2026-06-29T14:22:03.274011+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": true, "execution_time_seconds": 2.977}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=show | commands=1 | time=2.977s
+{"timestamp": "2026-06-29T16:15:23.354666+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": true, "execution_time_seconds": 3.611}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=show | commands=1 | time=3.611s
+{"timestamp": "2026-06-29T16:27:21.644370+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version", "clear ip bgp *"], "success": false, "error": "VALIDATION: Mixed operational and configuration commands are not allowed."}
+[AUDIT] FAILED | device=10.1.15.113 | mode=N/A | commands=2
+{"timestamp": "2026-06-29T16:30:48.294756+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["clear ip bgp *"], "mode": "config", "success": true, "execution_time_seconds": 3.134}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=config | commands=1 | time=3.134s
+{"timestamp": "2026-06-29T16:33:41.630870+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["clear ip bgp *"], "mode": "show", "success": true, "execution_time_seconds": 2.913}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=show | commands=1 | time=2.913s
+{"timestamp": "2026-06-29T16:51:23.898994+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show ip bgp summary"], "mode": "show", "success": true, "execution_time_seconds": 2.481}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=show | commands=1 | time=2.481s
+{"timestamp": "2026-06-30T09:05:48.435993+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "show", "success": true, "execution_time_seconds": 3.496}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=show | commands=1 | time=3.496s
+{"timestamp": "2026-06-30T09:51:29.575238+00:00", "device": "", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ndevice\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short"}
+[AUDIT] FAILED | device= | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:51:29.583576+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-30T09:51:29.591807+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-30T09:51:29.598119+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["reload"], "success": false, "error": "VALIDATION: Blocked dangerous command: 'reload'"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:51:29.605926+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:51:29.614774+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Authentication failed"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:51:29.624344+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Failed to connect to 10.0.0.1"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:51:29.632081+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Connection timed out"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:51:29.641164+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["hostname R1"], "mode": "config", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=config | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:51:29.649528+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["configure terminal"], "success": false, "error": "VALIDATION: Command 'configure terminal' is managed automatically by the server. Do not include it in the command list."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:52:22.943913+00:00", "device": "", "user": "mcp_client", "commands": ["show version"], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ndevice\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short"}
+[AUDIT] FAILED | device= | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:52:22.953664+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-30T09:52:22.961907+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": [], "success": false, "error": "VALIDATION: Invalid input: 1 validation error for ExecuteCommandsRequest\ncommands\n  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.13/v/too_short"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=0
+{"timestamp": "2026-06-30T09:52:22.970114+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["reload"], "success": false, "error": "VALIDATION: Blocked dangerous command: 'reload'"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:52:22.978578+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:52:22.987298+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Authentication failed"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:52:22.996148+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Failed to connect to 10.0.0.1"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:52:23.004856+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": false, "execution_time_seconds": 0.0, "error": "Connection timed out"}
+[AUDIT] FAILED | device=10.0.0.1 | mode=exec | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:52:23.011751+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["hostname R1"], "mode": "config", "success": true, "execution_time_seconds": 0.0}
+[AUDIT] SUCCESS | device=10.0.0.1 | mode=config | commands=1 | time=0.000s
+{"timestamp": "2026-06-30T09:52:23.021068+00:00", "device": "10.0.0.1", "user": "mcp_client", "commands": ["configure terminal"], "success": false, "error": "VALIDATION: Command 'configure terminal' is managed automatically by the server. Do not include it in the command list."}
+[AUDIT] FAILED | device=10.0.0.1 | mode=N/A | commands=1
+{"timestamp": "2026-06-30T09:55:02.874369+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show ip bgp summery"], "mode": "exec", "success": true, "execution_time_seconds": 3.233}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=1 | time=3.233s
+{"timestamp": "2026-07-01T09:25:34.632337+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show version"], "mode": "exec", "success": true, "execution_time_seconds": 9.253}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=1 | time=9.253s
+{"timestamp": "2026-07-01T09:26:32.876912+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["clear ip bgp *"], "mode": "exec", "success": true, "execution_time_seconds": 14.946}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=1 | time=14.946s
+{"timestamp": "2026-07-01T09:28:33.838175+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show ip bgp", "show ip bgp summary", "show ip bgp neighbors advertised-routes"], "mode": "exec", "success": true, "execution_time_seconds": 18.153}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=3 | time=18.153s
+{"timestamp": "2026-07-01T09:28:49.945676+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show ip bgp neighbors 192.168.12.2 advertised-routes", "show ip bgp neighbors 192.168.12.2 received-routes"], "mode": "exec", "success": true, "execution_time_seconds": 12.116}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=2 | time=12.116s
+{"timestamp": "2026-07-01T09:29:49.078977+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show running-config | section router bgp", "show ip route bgp"], "mode": "exec", "success": true, "execution_time_seconds": 24.049}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=2 | time=24.049s
+{"timestamp": "2026-07-01T09:30:06.128998+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show route-map BLOCK-ROUTES", "show ip prefix-list", "show ip access-lists"], "mode": "exec", "success": true, "execution_time_seconds": 12.533}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=3 | time=12.533s
+{"timestamp": "2026-07-01T09:32:58.231980+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["router bgp 65001", "no neighbor 192.168.12.2 route-map BLOCK-ROUTES out"], "mode": "config", "success": true, "execution_time_seconds": 31.13}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=config | commands=2 | time=31.130s
+{"timestamp": "2026-07-01T09:33:26.100744+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show running-config | section router bgp", "show ip bgp neighbors 192.168.12.2 advertised-routes"], "mode": "exec", "success": true, "execution_time_seconds": 21.744}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=2 | time=21.744s
+{"timestamp": "2026-07-01T09:33:38.920295+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["clear ip bgp 192.168.12.2 soft out"], "mode": "exec", "success": true, "execution_time_seconds": 7.745}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=1 | time=7.745s
+{"timestamp": "2026-07-01T09:34:01.540243+00:00", "device": "10.1.15.113", "user": "mcp_client", "commands": ["show ip bgp neighbors 192.168.12.2 advertised-routes"], "mode": "exec", "success": true, "execution_time_seconds": 19.338}
+[AUDIT] SUCCESS | device=10.1.15.113 | mode=exec | commands=1 | time=19.338s

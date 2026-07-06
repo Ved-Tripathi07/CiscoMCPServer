@@ -1,0 +1,19 @@
+# Cisco MCP Server - Device Inventory
+# Add devices that the MCP server is allowed to connect to.
+# If this file is empty or missing, the server allows connections to any device.
+
+devices:
+  "10.1.15.113":
+    hostname: "R1"
+    platform: "cisco_iosxe"
+    description: "Core Router 1"
+
+  "10.10.10.2":
+    hostname: "R2"
+    platform: "cisco_iosxe"
+    description: "Core Router 2"
+
+  "10.10.10.3":
+    hostname: "SW1"
+    platform: "cisco_iosxe"
+    description: "Distribution Switch 1"

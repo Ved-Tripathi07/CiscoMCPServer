@@ -1,0 +1,4 @@
+{
+  "mcp_server/tests/test_classifier.py::TestClassifyCommands::test_all_show": true,
+  "mcp_server/tests/test_classifier.py::TestClassifyCommands::test_single_show": true
+}
